@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "EduGuide",
+    "slug": "eduguide",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpeg",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#1565C0"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.jpeg",
+        "backgroundColor": "#1565C0"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.jpeg"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
